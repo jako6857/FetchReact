@@ -1,0 +1,21 @@
+.app {
+  min-height: 100vh;
+  padding: 1rem;
+  text-align: center;
+  max-width: 500px;
+  margin: auto;
+}
+
+:root[data-theme="light"] {
+  --bg-color: #f4f4f4;
+  --text-color: #222;
+  --button-bg: #222;
+  --button-text: #ffffff;
+}
+
+:root[data-theme="dark"] {
+  --bg-color: #121212;
+  --text-color: #f4f4f4;
+  --button-bg: #f4f4f4;
+  --button-text: #121212;
+}

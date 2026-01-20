@@ -1,0 +1,27 @@
+.toggle {
+  margin-bottom: 1rem;
+}
+
+.light {
+  color: #ffffff;
+}
+
+.dark {
+  color: #ffffff;
+}
+
+
+.theme {
+  background-color: var(--button-bg);
+  color: var(--button-text);
+
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.theme:hover {
+  opacity: 0.85;
+}
+

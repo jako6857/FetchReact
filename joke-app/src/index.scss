@@ -1,0 +1,9 @@
+html[data-theme="light"] {
+  --button-bg: #222;
+  --button-text: #ffffff;
+}
+
+html[data-theme="dark"] {
+  --button-bg: #f4f4f4;
+  --button-text: #f6f6f6;
+}

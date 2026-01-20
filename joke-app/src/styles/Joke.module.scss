@@ -1,0 +1,22 @@
+.jokeCard {
+  background: var(--card-bg);
+  padding: 1rem;
+  border-radius: 12px;
+  margin-top: 1rem;
+}
+
+.setup {
+  font-weight: bold;
+}
+
+.punchline {
+  margin: 0.5rem 0 1rem;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
